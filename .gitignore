@@ -1,0 +1,12 @@
+# Bỏ qua thư mục môi trường 
+env/ 
+
+# Bỏ qua dữ liệu đã convert 
+converted_all/ 
+data/ 
+dataset/ 
+Xray_cervical_20250918/ 
+
+#model 
+sam2.1_b.pt 
+sam2.1_l.pt
